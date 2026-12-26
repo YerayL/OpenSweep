@@ -18,6 +18,8 @@ android {
 
     buildTypes {
         release {
+            // The fork is signed separately and can coexist with the upstream package.
+            applicationIdSuffix '.yerayl'
             minifyEnabled true
             proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
         }

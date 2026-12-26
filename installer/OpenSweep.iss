@@ -10,11 +10,11 @@
 AppId={{6E2B4F1A-3C7D-4E8B-9A15-0F5D2C8B7A31}
 AppName=OpenSweep
 AppVersion={#AppVersion}
-AppVerName=OpenSweep {#AppVersion}
+AppVerName=OpenSweep {#AppVersion} (YerayL)
 AppPublisher=OpenSweep contributors
-AppPublisherURL=https://github.com/dinesh-devkota/OpenSweep
-AppSupportURL=https://github.com/dinesh-devkota/OpenSweep/issues
-AppUpdatesURL=https://github.com/dinesh-devkota/OpenSweep/releases
+AppPublisherURL=https://github.com/YerayL/OpenSweep
+AppSupportURL=https://github.com/YerayL/OpenSweep
+AppUpdatesURL=https://github.com/YerayL/OpenSweep/releases
 AppComments=Open-source Windows maintenance, cleanup previews, startup management and updates
 VersionInfoVersion={#AppVersion}
 VersionInfoProductName=OpenSweep
