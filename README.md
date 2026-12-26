@@ -1,5 +1,17 @@
 # OpenSweep for Windows and Android
 
+## Interface languages in this fork
+
+OpenSweep follows the system language on first launch. Choose **Settings → Appearance → Language** on Windows or **Device → Language** on Android to switch immediately. Choose **Follow system** to undo the override. Your choice is saved locally. English is the fallback if no supported language matches.
+
+默认跟随系统语言。Windows 版在 **设置 → 外观 → 语言** 中切换，Android 版在 **设备 → 语言** 中切换。繁體中文使用者可在 Windows 的 **設定 → 外觀 → 語言** 或 Android 的 **裝置 → 語言** 中切換。
+
+Both apps include English, 简体中文, 繁體中文, 日本語, 한국어, Español, Français, Deutsch, Português (Brasil), Русский, Italiano, العربية, हिन्दी and Bahasa Indonesia. On Windows, finish active tasks before switching. Changing the displayed language clears previous scan results and keeps saved preferences.
+
+**Build this fork** to get the language picker. The download badges and release links below point to the upstream project. See [language resources and checks](docs/localization.md) for build and test commands.
+
+## About OpenSweep
+
 OpenSweep is a free, open-source cleaner for Windows and Android. On Windows, review temporary files and browser caches, manage startup apps, investigate storage, and update your software. On Android, preview duplicate photos and videos, review screenshots, old downloads, installers and large files, protect folders, and move supported media to Android's Trash with restore controls. Shared-storage scans, app management and optional Shizuku cache trimming are included. Both apps are ad-free and telemetry-free.
 
 [![Download OpenSweep Setup for Windows](https://img.shields.io/badge/Download-OpenSweep%20Setup%20(Free)-10B981?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dinesh-devkota/OpenSweep/releases/latest/download/OpenSweep-Setup.exe)
